@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+activations/
+outputs/
+checkpoints/
+ess_tens/
+*.pt
+*.safetensors
+wandb/
+.hydra/
+630k-audioset-best.pt
+*.tmp
+.claude/
+docs/superpowers/
